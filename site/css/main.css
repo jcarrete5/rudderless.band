@@ -1,0 +1,97 @@
+.body {
+    margin: 0;
+}
+
+.body__bg-img {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 25%;
+    height: 100%;
+    z-index: -1;
+}
+
+.body__bg-img_smiley {
+    background-image: url("/img/smiley-1.jpg");
+    background-size: cover;
+    background-position: 23% 0%;
+    background-repeat: no-repeat;
+    left: 0%;
+}
+
+.body__bg-img_jason {
+    background-image: url("/img/jason-2.jpg");
+    background-size: cover;
+    background-position: 53% 0%;
+    background-repeat: no-repeat;
+    left: 25%;
+}
+
+.body__bg-img_gabe {
+    background-image: url("/img/gabe-1.jpg");
+    background-size: cover;
+    background-position: 65% 0%;
+    background-repeat: no-repeat;
+    left: 50%;
+}
+
+.body__bg-img_zach {
+    background-image: url("/img/zach-1.jpg");
+    background-size: cover;
+    background-position: 70% 0%;
+    background-repeat: no-repeat;
+    left: 75%;
+}
+
+/*
+ * Stack background images vertically when aspect ratio is less
+ * than 1.
+ */
+@media (max-aspect-ratio: 1/1) {
+    .body__bg-img {
+        width: 100%;
+        height: 25%;
+    }
+
+    .body__bg-img_smiley {
+        background-size: 150% auto;
+        background-position: 0% 10%;
+        top: 0%;
+        left: 0;
+    }
+
+    .body__bg-img_jason {
+        background-size: cover;
+        background-position: 53% 40%;
+        top: 25%;
+        left: 0;
+    }
+
+    .body__bg-img_gabe {
+        background-size: 150% auto;
+        background-position: 70% 38%;
+        top: 50%;
+        left: 0;
+    }
+
+    .body__bg-img_zach {
+        background-size: cover;
+        background-position: 100% 15%;
+        top: 75%;
+        left: 0;
+    }
+}
+
+.main {
+
+}
+
+.main__logo {
+    margin: auto;
+    width: 70%;
+}
+
+.logo__image {
+    width: 100%;
+    height: 100%;
+}
