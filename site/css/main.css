@@ -1,5 +1,4 @@
 .body {
-    margin: 0;
 }
 
 .body__bg-img {
@@ -9,6 +8,7 @@
     width: 25%;
     height: 100%;
     z-index: -1;
+    filter: blur(2px);
 }
 
 .body__bg-img_smiley {
@@ -82,8 +82,10 @@
     }
 }
 
-.main {
-
+@media (max-aspect-ratio: 1/1) {
+    .main {
+        margin-top: 30vh;
+    }
 }
 
 .main__logo {
@@ -94,4 +96,32 @@
 .logo__image {
     width: 100%;
     height: 100%;
+}
+
+.external-links {
+    display: block flex;
+    width: fit-content;
+    background: rgb(0 0 0 / 70%);
+    border-radius: 1em;
+    list-style: none;
+    padding: 0.5em;
+    margin: auto;
+}
+
+.external-links__item {
+    display: block;
+    margin: auto 1em;
+}
+
+.brand-link {
+    display: block;
+}
+
+.brand-link:hover {
+}
+
+.brand-link__img {
+    display: block;
+    width: auto;
+    height: 2em;
 }
