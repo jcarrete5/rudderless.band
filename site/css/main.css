@@ -13,7 +13,7 @@
 }
 
 .body__bg-img_smiley {
-    background-image: url("/img/smiley-1.jpg");
+    background-image: url("/img/smiley-1.webp");
     background-size: cover;
     background-position: 23% 0%;
     background-repeat: no-repeat;
@@ -21,7 +21,7 @@
 }
 
 .body__bg-img_jason {
-    background-image: url("/img/jason-2.jpg");
+    background-image: url("/img/jason-2.webp");
     background-size: cover;
     background-position: 53% 0%;
     background-repeat: no-repeat;
@@ -29,7 +29,7 @@
 }
 
 .body__bg-img_gabe {
-    background-image: url("/img/gabe-1.jpg");
+    background-image: url("/img/gabe-1.webp");
     background-size: cover;
     background-position: 65% 0%;
     background-repeat: no-repeat;
@@ -37,7 +37,7 @@
 }
 
 .body__bg-img_zach {
-    background-image: url("/img/zach-1.jpg");
+    background-image: url("/img/zach-1.webp");
     background-size: cover;
     background-position: 70% 0%;
     background-repeat: no-repeat;
