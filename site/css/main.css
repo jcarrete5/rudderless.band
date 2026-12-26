@@ -13,15 +13,21 @@
 }
 
 .body__bg-img_smiley {
-    background-image: url("/img/smiley-1.webp");
+    background-image: image-set(
+        url("/img/smiley/smiley-1600w-70.jpg") 2x,
+        url("/img/smiley/smiley-800w-70.jpg") 1x
+    );
     background-size: cover;
-    background-position: 23% 0%;
+    background-position: 50% 0%;
     background-repeat: no-repeat;
     left: 0%;
 }
 
 .body__bg-img_jason {
-    background-image: url("/img/jason-2.webp");
+    background-image: image-set(
+        url("/img/jason/jason-1600w-70.jpg") 2x,
+        url("/img/jason/jason-800w-70.jpg") 1x
+    );
     background-size: cover;
     background-position: 53% 0%;
     background-repeat: no-repeat;
@@ -29,17 +35,23 @@
 }
 
 .body__bg-img_gabe {
-    background-image: url("/img/gabe-1.webp");
+    background-image: image-set(
+        url("/img/gabe/gabe-1600w-70.jpg") 2x,
+        url("/img/gabe/gabe-800w-70.jpg") 1x
+    );
     background-size: cover;
-    background-position: 65% 0%;
+    background-position: 40% 0%;
     background-repeat: no-repeat;
     left: 50%;
 }
 
 .body__bg-img_zach {
-    background-image: url("/img/zach-1.webp");
+    background-image: image-set(
+        url("/img/zach/zach-1600w-70.jpg") 2x,
+        url("/img/zach/zach-800w-70.jpg") 1x
+    );
     background-size: cover;
-    background-position: 70% 0%;
+    background-position: 50% 0%;
     background-repeat: no-repeat;
     left: 75%;
 }
@@ -111,7 +123,7 @@
     }
 
     .body__bg-img_smiley {
-        background-size: 150% auto;
+        background-size: cover;
         background-position: 0% 10%;
         top: 0%;
         left: 0;
@@ -119,14 +131,14 @@
 
     .body__bg-img_jason {
         background-size: cover;
-        background-position: 53% 40%;
+        background-position: 50% 20%;
         top: 25%;
         left: 0;
     }
 
     .body__bg-img_gabe {
-        background-size: 150% auto;
-        background-position: 70% 38%;
+        background-size: cover;
+        background-position: 50% 30%;
         top: 50%;
         left: 0;
     }
