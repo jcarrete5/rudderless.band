@@ -8,11 +8,82 @@
       name="description"
       content="Rudderless is a punk-rock band based in Philadelphia PA."
     >
-    <link rel="preload" href="/img/smiley/smiley-1600w-70.jpg" as="image" type="image/jpeg">
-    <link rel="preload" href="/img/jason/jason-1600w-70.jpg" as="image" type="image/jpeg">
-    <link rel="preload" href="/img/gabe/gabe-1600w-70.jpg" as="image" type="image/jpeg">
-    <link rel="preload" href="/img/zach/zach-1600w-70.jpg" as="image" type="image/jpeg">
     <link rel="stylesheet" href="css/main.css">
+    <style>
+      .body__bg-img_smiley {
+        background-image: image-set(
+          url("/img/smiley/smiley-1600w-70.jpg") 2x,
+          url("/img/smiley/smiley-800w-70.jpg") 1x
+        );
+        background-size: cover;
+        background-position: 50% 0%;
+        background-repeat: no-repeat;
+        left: 0%;
+      }
+
+      .body__bg-img_jason {
+        background-image: image-set(
+          url("/img/jason/jason-1600w-70.jpg") 2x,
+          url("/img/jason/jason-800w-70.jpg") 1x
+        );
+        background-size: cover;
+        background-position: 53% 0%;
+        background-repeat: no-repeat;
+        left: 25%;
+      }
+
+      .body__bg-img_gabe {
+        background-image: image-set(
+          url("/img/gabe/gabe-1600w-70.jpg") 2x,
+          url("/img/gabe/gabe-800w-70.jpg") 1x
+        );
+        background-size: cover;
+        background-position: 40% 0%;
+        background-repeat: no-repeat;
+        left: 50%;
+      }
+
+      .body__bg-img_zach {
+        background-image: image-set(
+          url("/img/zach/zach-1600w-70.jpg") 2x,
+          url("/img/zach/zach-800w-70.jpg") 1x
+        );
+        background-size: cover;
+        background-position: 50% 0%;
+        background-repeat: no-repeat;
+        left: 75%;
+      }
+
+      @media (max-aspect-ratio: 1/1) {
+        .body__bg-img_smiley {
+          background-size: cover;
+          background-position: 0% 10%;
+          top: 0%;
+          left: 0;
+        }
+
+        .body__bg-img_jason {
+          background-size: cover;
+          background-position: 50% 20%;
+          top: 25%;
+          left: 0;
+        }
+
+        .body__bg-img_gabe {
+          background-size: cover;
+          background-position: 50% 30%;
+          top: 50%;
+          left: 0;
+        }
+
+        .body__bg-img_zach {
+          background-size: cover;
+          background-position: 100% 15%;
+          top: 75%;
+          left: 0;
+        }
+      }
+    </style>
     <title>Rudderless</title>
   </head>
   <body class="body">
