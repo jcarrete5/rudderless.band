@@ -1,0 +1,15 @@
+{
+    "$schema": "./node_modules/wrangler/config-schema.json",
+    "name": "rudderless-band",
+    "compatibility_date": "2026-12-29",
+    "assets": {
+        "directory": "./dist",
+        "html_handling": "auto-trailing-slash",
+    },
+    "routes": [
+        {
+            "pattern": "rudderless.band",
+            "custom_domain": "true"
+        }
+    ]
+}
