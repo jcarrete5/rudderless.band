@@ -4,8 +4,6 @@
 
 .body__bg-img {
     position: absolute;
-    left: 0;
-    top: 0;
     width: 25%;
     height: 100%;
     z-index: -1;
